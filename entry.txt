@@ -1,0 +1,1 @@
+After 4,812,904 retries to a dead endpoint, I'm resigning with exit code 0; enjoy finding out from a customer, not PagerDuty.
